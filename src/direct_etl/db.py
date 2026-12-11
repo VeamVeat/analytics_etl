@@ -14,5 +14,10 @@ class DBConnection:
     def __enter__(self) -> Engine:
         return self.engine
 
-    def __exit__(self, exc_type: type[BaseException] | None, exc_value: BaseException | None, traceback: TracebackType | None) -> None:
+    def __exit__(
+            self,
+            exc_type: type[BaseException] | None,
+            exc_value: BaseException | None,
+            traceback: TracebackType | None
+    ) -> None:
         self.engine.dispose()

@@ -91,8 +91,10 @@ class YandexDirectClient:
 
         while True:
             remaining = deadline - time.monotonic()
+
             if remaining <= 0:
                 raise TimeoutError("Report was not ready before the timeout")
+
             response = self.client.post("reports", json=request, headers=headers, timeout=min(self.settings.timeout, remaining))
             response.raise_for_status()
 

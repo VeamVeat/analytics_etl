@@ -42,4 +42,3 @@ def transform_statistics(items: list[dict]) -> list[AdvertisementDailyStatistics
         )
         for item in items
     ]
-

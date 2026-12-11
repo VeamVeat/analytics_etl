@@ -24,6 +24,8 @@ def get_campaigns(
     service: Annotated[CampaignService, Depends()],
 ) -> CampaignResponse:
     unsupported = set(request.params.FieldNames) - {"Id", "Name", "State", "Status"}
+
     if unsupported:
         raise HTTPException(status_code=400, detail=f"Unsupported fields: {', '.join(sorted(unsupported))}")
+
     return service.get_campaigns(request.params)
