@@ -34,6 +34,23 @@
    docker compose logs --tail=100
    ```
 
+### Показать интерфейсы с других устройств
+
+На сервере используйте отдельный профиль, который публикует Airflow и Mock API на внешних интерфейсах. PostgreSQL остаётся закрытым:
+
+```sh
+docker compose -f docker-compose.yaml -f docker-compose.server.yaml up -d --build
+```
+
+Разрешите входящие TCP-порты `8080` (Airflow) и `8000` (Swagger Mock API) в firewall сервера и панели хостинга. После этого интерфейсы доступны по адресам `http://АДРЕС_СЕРВЕРА:8080` и `http://АДРЕС_СЕРВЕРА:8000/docs`.
+
+Это временный демонстрационный режим без HTTPS. Airflow в примере использует учётную запись `admin:admin`, поэтому не оставляйте интерфейсы публичными. После демонстрации остановите сервисы и запустите их с локальной конфигурацией:
+
+```sh
+docker compose -f docker-compose.yaml -f docker-compose.server.yaml down
+docker compose up -d
+```
+
 4. Откройте Airflow. На сервере порты привязаны к `127.0.0.1`; с компьютера подключитесь SSH-туннелем:
 
    ```sh

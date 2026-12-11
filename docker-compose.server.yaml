@@ -1,0 +1,8 @@
+services:
+  mock-api:
+    ports: !override
+      - "${MOCK_API_PORT}:${MOCK_API_PORT}"
+
+  airflow-api-server:
+    ports: !override
+      - "${AIRFLOW_PORT}:8080"
