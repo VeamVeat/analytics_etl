@@ -1,0 +1,6 @@
+id,name,state,status
+101,Search Advertising,ON,ACCEPTED
+102,Brand Advertising,ON,ACCEPTED
+103,Retargeting,ON,ACCEPTED
+104,Product Advertising,ON,ACCEPTED
+105,Seasonal Advertising,SUSPENDED,ACCEPTED

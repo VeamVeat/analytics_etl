@@ -1,0 +1,32 @@
+[
+    {
+        "Id": 101,
+        "Name": "Search Advertising",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 102,
+        "Name": "Brand Advertising",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 103,
+        "Name": "Retargeting",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 104,
+        "Name": "Product Advertising",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 105,
+        "Name": "Seasonal Advertising",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    }
+]

@@ -1,0 +1,402 @@
+[
+    {
+        "Id": 10101,
+        "CampaignId": 101,
+        "AdGroupId": 1010,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10102,
+        "CampaignId": 101,
+        "AdGroupId": 1010,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10103,
+        "CampaignId": 101,
+        "AdGroupId": 1010,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10104,
+        "CampaignId": 101,
+        "AdGroupId": 1010,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10105,
+        "CampaignId": 101,
+        "AdGroupId": 1010,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10106,
+        "CampaignId": 101,
+        "AdGroupId": 1011,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10107,
+        "CampaignId": 101,
+        "AdGroupId": 1011,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10108,
+        "CampaignId": 101,
+        "AdGroupId": 1011,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10109,
+        "CampaignId": 101,
+        "AdGroupId": 1011,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10110,
+        "CampaignId": 101,
+        "AdGroupId": 1011,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10201,
+        "CampaignId": 102,
+        "AdGroupId": 1020,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10202,
+        "CampaignId": 102,
+        "AdGroupId": 1020,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10203,
+        "CampaignId": 102,
+        "AdGroupId": 1020,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10204,
+        "CampaignId": 102,
+        "AdGroupId": 1020,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10205,
+        "CampaignId": 102,
+        "AdGroupId": 1020,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10206,
+        "CampaignId": 102,
+        "AdGroupId": 1021,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10207,
+        "CampaignId": 102,
+        "AdGroupId": 1021,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10208,
+        "CampaignId": 102,
+        "AdGroupId": 1021,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10209,
+        "CampaignId": 102,
+        "AdGroupId": 1021,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10210,
+        "CampaignId": 102,
+        "AdGroupId": 1021,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10301,
+        "CampaignId": 103,
+        "AdGroupId": 1030,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10302,
+        "CampaignId": 103,
+        "AdGroupId": 1030,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10303,
+        "CampaignId": 103,
+        "AdGroupId": 1030,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10304,
+        "CampaignId": 103,
+        "AdGroupId": 1030,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10305,
+        "CampaignId": 103,
+        "AdGroupId": 1030,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10306,
+        "CampaignId": 103,
+        "AdGroupId": 1031,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10307,
+        "CampaignId": 103,
+        "AdGroupId": 1031,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10308,
+        "CampaignId": 103,
+        "AdGroupId": 1031,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10309,
+        "CampaignId": 103,
+        "AdGroupId": 1031,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10310,
+        "CampaignId": 103,
+        "AdGroupId": 1031,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10401,
+        "CampaignId": 104,
+        "AdGroupId": 1040,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10402,
+        "CampaignId": 104,
+        "AdGroupId": 1040,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10403,
+        "CampaignId": 104,
+        "AdGroupId": 1040,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10404,
+        "CampaignId": 104,
+        "AdGroupId": 1040,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10405,
+        "CampaignId": 104,
+        "AdGroupId": 1040,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10406,
+        "CampaignId": 104,
+        "AdGroupId": 1041,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10407,
+        "CampaignId": 104,
+        "AdGroupId": 1041,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10408,
+        "CampaignId": 104,
+        "AdGroupId": 1041,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10409,
+        "CampaignId": 104,
+        "AdGroupId": 1041,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10410,
+        "CampaignId": 104,
+        "AdGroupId": 1041,
+        "Type": "TEXT_AD",
+        "State": "ON",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10501,
+        "CampaignId": 105,
+        "AdGroupId": 1050,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10502,
+        "CampaignId": 105,
+        "AdGroupId": 1050,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10503,
+        "CampaignId": 105,
+        "AdGroupId": 1050,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10504,
+        "CampaignId": 105,
+        "AdGroupId": 1050,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10505,
+        "CampaignId": 105,
+        "AdGroupId": 1050,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10506,
+        "CampaignId": 105,
+        "AdGroupId": 1051,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10507,
+        "CampaignId": 105,
+        "AdGroupId": 1051,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10508,
+        "CampaignId": 105,
+        "AdGroupId": 1051,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10509,
+        "CampaignId": 105,
+        "AdGroupId": 1051,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    },
+    {
+        "Id": 10510,
+        "CampaignId": 105,
+        "AdGroupId": 1051,
+        "Type": "TEXT_AD",
+        "State": "SUSPENDED",
+        "Status": "ACCEPTED"
+    }
+]

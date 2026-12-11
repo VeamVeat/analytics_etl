@@ -1,0 +1,7 @@
+{"timestamp":"2026-12-11T07:57:32.335164Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2026-12-11T07:57:32.335742Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/yandex_direct_etl.py","logger":"airflow.models.dagbag.BundleDagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2026-12-11T07:57:32.603245Z","level":"info","event":"INFO:httpx:HTTP Request: POST http://mock-api:8000/json/v5/campaigns \"HTTP/1.1 200 OK\"","logger":"task.stdout"}
+{"timestamp":"2026-12-11T07:57:32.616882Z","level":"info","event":"INFO:httpx:HTTP Request: POST http://mock-api:8000/json/v5/ads \"HTTP/1.1 200 OK\"","logger":"task.stdout"}
+{"timestamp":"2026-12-11T07:57:32.621966Z","level":"info","event":"INFO:httpx:HTTP Request: POST http://mock-api:8000/json/v5/reports \"HTTP/1.1 201 Created\"","logger":"task.stdout"}
+{"timestamp":"2026-12-11T07:57:33.636006Z","level":"info","event":"INFO:httpx:HTTP Request: POST http://mock-api:8000/json/v5/reports \"HTTP/1.1 200 OK\"","logger":"task.stdout"}
+{"timestamp":"2026-12-11T07:57:33.645568Z","level":"info","event":"INFO:direct_etl.services.pipeline:ETL completed for 2026-12-01 to 2026-12-03: {'campaigns': 5, 'ads': 50, 'statistics': 150}","logger":"task.stdout"}
